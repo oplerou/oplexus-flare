@@ -41,7 +41,7 @@
   // so a new agent needs no new bucket, just a distinct AGENT_NAME. The
   // binding name BACKUP_BUCKET is the convention @cloudflare/sandbox expects.
   "r2_buckets": [
-    { "binding": "BACKUP_BUCKET", "bucket_name": "hermes-flare-data" }
+    { "binding": "BACKUP_BUCKET", "bucket_name": "oplexusagent-memory" }
   ],
 
   // Wake the container every 5 min: restore-if-needed, keep the gateway alive,
